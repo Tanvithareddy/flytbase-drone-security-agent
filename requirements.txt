@@ -1,0 +1,11 @@
+numpy>=1.24.0
+opencv-python>=4.8.0
+pandas>=2.0.0
+pillow>=10.0.0
+matplotlib>=3.7.0
+streamlit>=1.30.0
+pytest>=8.0.0
+# Optional VLM & LangChain integrations (system runs offline without them via OpenCV/text backends)
+# langchain>=0.2.0
+# transformers>=4.40.0
+# torch>=2.2.0
